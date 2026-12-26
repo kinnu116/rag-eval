@@ -1,0 +1,4 @@
+flask==3.0.2
+faiss-cpu==1.8.0
+sentence-transformers==2.5.1
+anthropic==0.19.1

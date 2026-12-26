@@ -1,0 +1,1 @@
+Random notes that do not describe any RAG system.
